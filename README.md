@@ -77,7 +77,7 @@ python -m unittest discover tests
 
 ### References
 
-Code:
+Code :
 
 - [openai/gpt-2](https://github.com/openai/gpt-2) has the model definition in TensorFlow, but not the training code
 - [openai/image-gpt](https://github.com/openai/image-gpt) has some more modern gpt-3 like modification in its code, good reference as well
