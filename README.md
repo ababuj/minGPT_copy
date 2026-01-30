@@ -1,5 +1,5 @@
 
-# minGPT - Official Main Version
+# minGPT - Official Main Version PR
 
 ![mingpt](mingpt.jpg)
 
