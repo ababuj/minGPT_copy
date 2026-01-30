@@ -1,5 +1,5 @@
 
-# minGPT
+# minGPT - Conflict Version
 
 ![mingpt](mingpt.jpg)
 
